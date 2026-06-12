@@ -1,0 +1,21 @@
+# Core geospatial stack
+osmnx>=1.9,<3.0
+networkx>=3.3,<4.0
+geopandas>=1.0,<2.0
+shapely>=2.0,<3.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+
+# Spatial indexing / classification (used by joins, plotting, KD-tree)
+scipy>=1.13,<2.0
+mapclassify>=2.6,<3.0
+rtree>=1.2,<2.0
+
+# Mapping & visualisation
+matplotlib>=3.8,<4.0
+contextily>=1.6,<2.0
+folium>=0.16,<1.0
+
+# CLI / UX
+click>=8.1,<9.0
+tqdm>=4.66,<5.0
