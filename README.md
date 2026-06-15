@@ -11,7 +11,7 @@ nothing but **open OpenStreetMap data**. One command downloads the pedestrian
 network, derives a transparent composite walkability score, and produces three
 publication-quality maps plus an interactive web map.
 
-**▶️ [Live interactive demo](https://codeblu.github.io/walkability-analysis)** &nbsp;·&nbsp; [Methodology](docs/methodology.md)
+**▶️ [Live interactive demo](https://codeblu007.github.io/walkability-analysis)** &nbsp;·&nbsp; [Methodology](docs/methodology.md)
 
 ![Composite walkability score](docs/images/03_walkability_score.png)
 
@@ -33,7 +33,7 @@ density. See **[docs/methodology.md](docs/methodology.md)** for the full method.
 
 ```bash
 # 1. Clone and enter the repo
-git clone https://github.com/codeblu/walkability-analysis.git
+git clone https://github.com/codeblu007/walkability-analysis.git
 cd walkability-analysis
 
 # 2. Create a virtual environment and install dependencies
@@ -106,6 +106,6 @@ limitations, are in **[docs/methodology.md](docs/methodology.md)**.
 ## About
 
 Built by [Ashwin Chandrasekar](https://www.linkedin.com/in/ashwin-chandrasekar)
-Part of my GIS portfolio — [see all projects](https://codeblu.github.io)
+Part of my GIS portfolio — [see all projects](https://codeblu007.github.io)
 
 Licensed under the [MIT License](LICENSE).
